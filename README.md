@@ -1,5 +1,8 @@
 # E-commerce Price Intelligence and Product Analytics
+## 🚀 Live Demo
 
+Explore the interactive dashboard:
+[Open E-commerce Price Intelligence App](https://ecommerce-price-intelligence-dapembmgdqwrmz4c7fnruy.streamlit.app/)
 ## Project Overview
 This project uses web scraping, Python, machine learning, and Power BI to collect and analyze e-commerce product data.
 
